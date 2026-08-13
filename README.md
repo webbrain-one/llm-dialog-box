@@ -1,6 +1,8 @@
+
+
 # llm-dialog-box
 
-This template should help get you started developing with Vue 3 in Vite.
+This template should help you get you started developing with Vue 3 in Vite.
 
 ## Recommended IDE Setup
 
@@ -30,6 +32,12 @@ npm run dev
 
 ```sh
 npm run build
+```
+
+### Preview the Production Build Locally
+
+```sh
+npm run preview
 ```
 
 ### Run Unit Tests with [Vitest](https://vitest.dev/)
